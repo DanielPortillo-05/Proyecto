@@ -1,15 +1,26 @@
 <div align="center">
 
-<img width="300" alt="Repair Tech" src="https://github.com/user-attachments/assets/31c1474d-f05d-4b3c-864d-037a9472285a" />
+BANNER
 
-# 🔧 Servicio Técnico
-### Gestor de Órdenes de Servicio Técnico
+<br>
 
-![POO](https://img.shields.io/badge/Programaci%C3%B3n%20Orientada%20a%20Objetos-0A9396?style=for-the-badge)
-![Proyecto](https://img.shields.io/badge/Proyecto-A-1F3347?style=for-the-badge)
-
-**Universidad Nacional Autónoma de Honduras**<br>
-Campus Cortés (UNAH)<br>
+### Universidad Nacional Autónoma de Honduras
+Campus Cortés<br>
 Departamento de Ingeniería en Sistemas Computacionales
 
+<br>
 
+<table>
+  <tr><td><b>Asignatura</b></td><td>Programación Orientada a Objetos</td></tr>
+  <tr><td><b>Sección</b></td><td>0901</td></tr>
+  <tr><td><b>Proyecto</b></td><td>A</td></tr>
+  <tr><td><b>Docente</b></td><td>Juan Alvarenga</td></tr>
+  <tr><td><b>Integrantes</b></td><td>Daniel Portillo · 20252000662<br>Diego Pineda · 2026200144</td></tr>
+  <tr><td><b>Fecha de entrega</b></td><td>10 de noviembre de 2026</td></tr>
+</table>
+
+<br>
+
+San Pedro Sula, Honduras
+
+</div>
