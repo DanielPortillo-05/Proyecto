@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="400" alt="Repair Tech" src="https://github.com/user-attachments/assets/29483362-fe0c-4e3b-9b66-9dd1bbd86a6f" />
+  <img width="400" alt="Repair Tech" src="https://github.com/user-attachments/assets/31c1474d-f05d-4b3c-864d-037a9472285a" />
 </p>
 
 <div align="center">
