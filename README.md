@@ -1,3 +1,6 @@
+<p align="center">
+  <img width="400" alt="Repair Tech" src="https://github.com/user-attachments/assets/29483362-fe0c-4e3b-9b66-9dd1bbd86a6f" />
+</p>
 
 <div align="center">
 
