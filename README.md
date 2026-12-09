@@ -12,21 +12,4 @@
 Campus Cortés (UNAH)<br>
 Departamento de Ingeniería en Sistemas Computacionales
 
----
 
-### 👥 Integrantes
-
-| Nombre | Número de cuenta |
-|:------:|:----------------:|
-| Daniel Portillo | 20252000662 |
-| Diego Pineda | 2026200144 |
-
-### 👨‍🏫 Docente
-Juan Alvarenga
-
-**Sección:** 0901<br>
-**Fecha de entrega:** 10 de noviembre de 2026
-
-📍 San Pedro Sula, Honduras
-
-</div>
