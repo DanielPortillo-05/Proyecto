@@ -1,9 +1,4 @@
 
-<p align="center">
-  <img src="<p align="center">
-  <img src="RUTA_DE_TU_IMAGEN" alt="Logo Repair Tech" width="400">
-</p>" alt="Logo Repair Tech" width="400">
-</p>
 <div align="center">
 
 # Universidad Nacional Autónoma de Honduras
