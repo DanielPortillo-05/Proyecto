@@ -28,4 +28,19 @@ Diego Pineda — 2026200144
 
 San Pedro Sula, Honduras
 
+<div align="center">
 
+<img width="300" alt="Repair Tech" src="https://github.com/user-attachments/assets/31c1474d-f05d-4b3c-864d-037a9472285a" />
+
+# 🔧 Servicio Técnico
+
+### Universidad Nacional Autónoma de Honduras
+**Campus Cortés (UNAH)**<br>
+Departamento de Ingeniería en Sistemas Computacionales
+
+![Materia](https://img.shields.io/badge/Materia-Programaci%C3%B3n%20Orientada%20a%20Objetos-0A9396?style=for-the-badge)
+![Año](https://img.shields.io/badge/A%C3%B1o-2026-1F3347?style=for-the-badge)
+
+</div>
+
+---
